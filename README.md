@@ -36,7 +36,7 @@
 - Git, GitHub, Vercel, Docker, Postman, Figma, VS Code
 
 ---
-
+<!---
 ### 📈 GitHub Stats
 
 <p align="center">
@@ -44,7 +44,7 @@
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aseid1997&theme=github-dark" alt="GitHub Streak" />
 </p>
-
+-->
 ---
 
 ### 📬 Let's Connect
